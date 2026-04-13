@@ -1,0 +1,8 @@
+- name: Creer l'utilisateur SQL avec acces distant
+  mysql_user:
+    name: admin_user
+    password: password123
+    priv: 'ma_super_db.*:ALL'
+    host: '%'  # <--- TRÈS IMPORTANT : autorise la connexion depuis la VM_1
+    state: present
+    login_unix_socket: /var/run/mysqld/mysqld.sock

@@ -1,0 +1,4 @@
+- name: Installer et mettre a jour les outils systeme
+  apt:
+    name: [htop, curl, vim, nano]
+    state: latest

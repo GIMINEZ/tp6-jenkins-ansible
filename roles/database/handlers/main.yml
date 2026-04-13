@@ -1,0 +1,5 @@
+---
+- name: Redémarrer MariaDB
+  service:
+    name: mysql
+    state: restarted

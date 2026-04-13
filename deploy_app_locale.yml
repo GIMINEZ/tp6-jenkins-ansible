@@ -1,0 +1,11 @@
+- name: Configuration du Serveur de Base de Données (VM_2)
+  hosts: db_server
+  become: yes
+  roles:
+    - database
+
+- name: Configuration du Serveur Web (VM_1)
+  hosts: web_server
+  become: yes
+  roles:
+    - apache

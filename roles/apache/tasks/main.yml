@@ -1,0 +1,10 @@
+- name: Installer Apache et PHP
+  apt:
+    name: [apache2, php, libapache2-mod-php, php-mysql]
+    state: present
+
+- name: Déployer le fichier index.php
+  copy:
+    src: ~/tp5_project/index.php
+    dest: /var/www/html/index.php
+    mode: '0644'

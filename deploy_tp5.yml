@@ -1,0 +1,12 @@
+- name: Configuration de la VM_1
+  hosts: VM_1
+  become: yes
+  roles:
+    - apache
+    - utils
+
+- name: Configuration de la VM_2
+  hosts: VM_2
+  become: yes
+  roles:
+    - utils
